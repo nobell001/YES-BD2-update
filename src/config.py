@@ -32,7 +32,7 @@ from src.utils.keep_awake import install_clone_display_cap
 
 # This marker is replaced with the Git tag when PyAppify creates the update
 # repository.  Source checkouts always read the project version from pyproject.
-version = "v0.6.8"
+version = "v0.6.9"
 
 
 def runtime_version(project_file: Path | None = None) -> str:
