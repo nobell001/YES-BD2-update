@@ -32,7 +32,7 @@ from src.utils.keep_awake import install_clone_display_cap
 
 # This marker is replaced with the Git tag when PyAppify creates the update
 # repository.  Source checkouts always read the project version from pyproject.
-version = "v0.6.9"
+version = "v0.6.10"
 
 
 def runtime_version(project_file: Path | None = None) -> str:
@@ -234,6 +234,7 @@ config = {
         ["src.tasks.RewardClaimTasks", "VoteRewardTask"],
         ["src.tasks.FreeDiamondTask", "FreeDiamondTask"],
         ["src.tasks.GluTalkTask", "GluTalkTask"],
+        ["src.tasks.SoulWagerTask", "SoulWagerTask"],
         ["src.tasks.EventRewardTask", "EventRewardTask"],
         ["src.tasks.CraftGearTask", "CraftGearTask"],
         ["src.tasks.DoomBookTask", "DoomBookTask"],
